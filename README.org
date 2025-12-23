@@ -1,0 +1,30 @@
+#+title: lethe - don't forget!
+
+lethe is a note-taking tool / personal wiki for Emacs that lives in a single ~org-mode~ file.
+It tries to be small, fast, and interoperable.
+
+* usage
+First, configure some /contexts/.
+A context is an Org file that contains some notes.
+You could use a single context for everything, or a context for personal notes and another context for work, or any other configuration.
+The paths specified are opened normally: you can e.g. encrypt certain contexts using to [[https://www.gnu.org/software/emacs/manual/html_mono/epa.html][EPA]] by specifying a path ending with ~.gpg~, or use a [[https://www.gnu.org/software/tramp/tramp-emacs.html][TRAMP]] remote path.
+
+#+begin_src emacs-lisp
+;; example of context configuration
+(setq lethe/contexts
+  (list
+    (lethe/context-make :name "public" :path "~/notes/public.org")
+    (lethe/context-make :name "private" :path "~/notes/private.org.gpg")))
+#+end_src
+
+Once you have configured at least one context, invoking the command ~lethe/open~ will prompt you for a context (if there are multiple) as well as the title for a note in that context.
+It will provide completions for existing titles for you to select from, or you can specify a new title to make a new note.
+It will then switch to a buffer where you can edit that note.
+That's it!
+* linking
+lethe provides a custom Org link type for linking between notes.
+They look like this:
+#+begin-src org
+[[lethe:public:Test Note]]
+#+end_src
+The usual ~org-store-note~ and ~org-insert-note~ functionality will work with lethe notes.
