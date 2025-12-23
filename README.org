@@ -7,7 +7,7 @@ It tries to be small, fast, and interoperable.
 First, configure some /contexts/.
 A context is an Org file that contains some notes.
 You could use a single context for everything, or a context for personal notes and another context for work, or any other configuration.
-The paths specified are opened normally: you can e.g. encrypt certain contexts using to [[https://www.gnu.org/software/emacs/manual/html_mono/epa.html][EPA]] by specifying a path ending with ~.gpg~, or use a [[https://www.gnu.org/software/tramp/tramp-emacs.html][TRAMP]] remote path.
+The paths specified are opened normally: you can e.g. encrypt certain contexts using [[https://www.gnu.org/software/emacs/manual/html_mono/epa.html][EPA]] by specifying a path ending with ~.gpg~, or use a [[https://www.gnu.org/software/tramp/tramp-emacs.html][TRAMP]] remote path.
 
 #+begin_src emacs-lisp
 ;; example of context configuration
