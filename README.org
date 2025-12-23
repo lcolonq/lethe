@@ -24,7 +24,7 @@ That's it!
 * linking
 lethe provides a custom Org link type for linking between notes.
 They look like this:
-#+begin-src org
+#+begin_src org
 [[lethe:public:Test Note]]
 #+end_src
 The usual ~org-store-note~ and ~org-insert-note~ functionality will work with lethe notes.
